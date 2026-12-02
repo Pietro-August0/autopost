@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>autopost</title>
+<body style="font-family:system-ui;max-width:640px;margin:40px auto;padding:0 16px">
+<h1>autopost</h1>
+<p id="m">Ferramenta pessoal que publica nossos próprios vídeos nas nossas próprias contas.</p>
+<p><a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a></p>
+<script>
+if (location.search.includes("code=")) {
+  document.getElementById("m").innerHTML =
+    "<b>Autorizado!</b> Copie o endereço inteiro da barra do navegador e cole no terminal.<br><br>" +
+    "<textarea style='width:100%;height:120px'>" + location.href.replace(/</g,"&lt;") + "</textarea>";
+}
+</script>
